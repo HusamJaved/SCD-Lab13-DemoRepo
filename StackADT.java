@@ -44,7 +44,7 @@ class Stack {
             sb.append(elements.get(i));
             if (i > 0) sb.append(", ");
         }
-        System.out.println(sb.append("]"));
+        System.out.println(sb.append("]  size = ").append(elements.size()));   // v2: also show the size
     }
 }
 
